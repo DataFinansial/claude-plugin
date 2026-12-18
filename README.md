@@ -6,14 +6,10 @@ Connect your DataFinansial account through Claude and approve read access. Accou
 
 Try asking “Bagaimana tren laba bersih BBCA selama tiga tahun buku terakhir? Sertakan tautan laporan untuk setiap angka.”
 
-[Setup and support](https://datafinansial.com/developers/mcp/claude) · [Manage connections](https://datafinansial.com/account/connections) · [Privacy](https://datafinansial.com/privasi) · [Terms](https://datafinansial.com/ketentuan)
+Install in Claude Code:
 
-## Claude Code
-
-Install the plugin from this repository with a GitHub account that can read it.
-
-```text
+```bash
 /plugin install datafinansial --marketplace DataFinansial/claude-plugin
 ```
 
-Run `/mcp`, select DataFinansial and follow the sign-in prompt. Ask Claude to compare two companies or trace a reported amount to its source. Keep credentials out of chat.
+[Setup and support](https://datafinansial.com/developers/mcp/claude) · [Manage connections](https://datafinansial.com/account/connections) · [Privacy](https://datafinansial.com/privasi) · [Terms](https://datafinansial.com/ketentuan)

@@ -1,6 +1,6 @@
 {
   "name": "datafinansial",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Research Indonesian stock fundamentals from financial statements, compare companies, screen covered stocks, and check figures with source links.",
   "author": {
     "name": "DataFinansial",
@@ -8,6 +8,18 @@
     "url": "https://datafinansial.com"
   },
   "homepage": "https://datafinansial.com/developers/mcp",
+  "keywords": [
+    "Indonesian stocks",
+    "Indonesian stock research",
+    "stock fundamentals",
+    "financial statements",
+    "stock screener",
+    "analisis fundamental saham",
+    "laporan keuangan saham",
+    "screener saham Indonesia"
+  ],
+  "displayName": "DataFinansial",
+  "repository": "https://github.com/DataFinansial/claude-plugin",
   "license": "Proprietary",
   "icon": "./assets/icon.svg",
   "documentationUrl": "https://datafinansial.com/developers/mcp/claude",
