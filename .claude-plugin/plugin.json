@@ -1,6 +1,6 @@
 {
   "name": "datafinansial",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Research Indonesian stock fundamentals from financial statements, compare companies, screen covered stocks, and check figures with source links.",
   "author": {
     "name": "DataFinansial",
