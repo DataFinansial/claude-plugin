@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "datafinansial": {
+      "type": "http",
+      "url": "https://mcp.datafinansial.com/mcp"
+    }
+  }
+}

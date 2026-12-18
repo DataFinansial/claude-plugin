@@ -1,0 +1,17 @@
+{
+  "name": "datafinansial",
+  "version": "0.2.0",
+  "description": "Research Indonesian stock fundamentals from financial statements, compare companies, screen covered stocks, and check figures with source links.",
+  "author": {
+    "name": "DataFinansial",
+    "email": "datafinansial@gmail.com",
+    "url": "https://datafinansial.com"
+  },
+  "homepage": "https://datafinansial.com/developers/mcp",
+  "license": "Proprietary",
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://datafinansial.com/developers/mcp/claude",
+  "supportUrl": "https://datafinansial.com/developers/mcp",
+  "privacyPolicyUrl": "https://datafinansial.com/privasi",
+  "termsOfServiceUrl": "https://datafinansial.com/ketentuan"
+}

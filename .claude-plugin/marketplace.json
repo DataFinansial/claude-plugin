@@ -1,0 +1,12 @@
+{
+  "name": "datafinansial-research",
+  "owner": { "name": "DataFinansial" },
+  "metadata": { "description": "Financial statement research for Indonesian public companies." },
+  "plugins": [
+    {
+      "name": "datafinansial",
+      "source": "./",
+      "description": "Research Indonesian companies using their financial statements."
+    }
+  ]
+}
