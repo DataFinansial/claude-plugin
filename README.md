@@ -6,10 +6,6 @@ Connect your DataFinansial account through Claude and approve read access. Accou
 
 Try asking “Bagaimana tren laba bersih BBCA selama tiga tahun buku terakhir? Sertakan tautan laporan untuk setiap angka.” or “Buatkan Excel sektor energi 2021 sampai 2025, hanya perusahaan yang ROA dan DER-nya lengkap.”
 
-Install in Claude Code:
-
-```bash
-/plugin install datafinansial --marketplace DataFinansial/claude-plugin
-```
+Install it from the plugin directory in Claude or Claude Code.
 
 [Setup and support](https://datafinansial.com/developers/mcp/claude) · [Manage connections](https://datafinansial.com/account/connections) · [Privacy](https://datafinansial.com/privasi) · [Terms](https://datafinansial.com/ketentuan)
