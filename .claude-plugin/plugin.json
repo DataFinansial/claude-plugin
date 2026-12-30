@@ -1,7 +1,7 @@
 {
   "name": "datafinansial",
-  "version": "0.3.1",
-  "description": "Research Indonesian stock fundamentals from financial statements, compare companies, screen covered stocks, build Excel files, and check figures with source links.",
+  "version": "0.4.0",
+  "description": "Research Indonesian stock fundamentals from financial statements, compare companies, screen stocks by sector, performance and year-end P/E or P/B, build Excel files, and check figures with source links.",
   "author": {
     "name": "DataFinansial",
     "email": "datafinansial@gmail.com",
