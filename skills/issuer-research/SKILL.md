@@ -1,11 +1,11 @@
 ---
 name: issuer-research
-description: Research one Indonesian issuer's financial statement trends, available filings, or printed rows through your own platform-managed DataFinansial account connection. Use for statement research about a named Indonesian listed company. Exclude standalone live-price, trading-volume, P/E, valuation, trade, portfolio or alert requests. Comparisons, screens and explicit figure audits have their own workflows.
+description: Research one Indonesian issuer's financial statement trends, available filings, or printed rows through your own platform-managed DataFinansial account connection. Use for statement research about a named Indonesian listed company. Covers quarter-end share prices, market cap and year-end P/E or P/B from annual reports. Exclude standalone live-price, trading-volume, valuation-judgment, trade, portfolio or alert requests. Comparisons, screens and explicit figure audits have their own workflows.
 ---
 
 # Issuer research
 
-Check the requested capability before fetching financial data. When the entire request concerns a live price, trading volume, P/E, valuation judgment, trade, portfolio action or alert, explain the unavailable capability and stop this research workflow. Naming an issuer does not make that request financial-statement research. Do not add unrequested fundamentals or offer to calculate P/E from a supplied price: these tools do not establish compatible per-share earnings and share-count inputs. If the user also requests supported statement research, complete that part with sources and disclose the unsupported part.
+Check the requested capability before fetching financial data. When the entire request concerns a live price, trading volume, valuation judgment, trade, portfolio action or alert, explain the unavailable capability and stop this research workflow. Naming an issuer does not make that request financial-statement research. Do not add unrequested fundamentals or calculate P/E from a supplied price: use the year-end multiples `get_share_prices` returns. If the user also requests supported statement research, complete that part with sources and disclose the unsupported part.
 
 Turn one issuer's available financial statements into a compact, sourced answer in the user's language. Read [financial semantics](references/financial-semantics.md) before interpreting periods or metrics, [evidence verification](references/evidence-verification.md) before publishing figures, and [access and recovery](references/access-and-recovery.md) if the connection or a tool fails.
 

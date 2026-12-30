@@ -45,4 +45,8 @@ Prefer a served calculated metric when it supports the requested calculation. Fo
 
 For a bank margin or comparison, use the published revenue fact as the denominator. Do not sum interest income and other operating income and call that sum revenue. A statement may show separate sharia income, fees, trading income or other rows. Name those printed labels when they matter to the user's definition, and do not add them into the denominator without a served amount. State the composition and limits alongside affected results. If the served revenue does not match the user's requested definition, keep that comparison or ranking unresolved.
 
-The tools do not supply live or historical prices, market cap, valuation multiples, EPS, dividend yield, order execution, portfolio holdings, saved-research writes or alert delivery. Do not create those capabilities through guesses or unrelated endpoint calls.
+`get_share_prices` returns the quarter-end closing, highest and lowest price, shares outstanding and market cap that annual reports print, and year-end P/E and P/B calculated from them. Give the quarter beside each price, never call one current, and compare market caps rather than prices across a stock split. A loss, negative equity or dollar statements have no multiple.
+
+It also returns the shareholders of 5% or more on 31 December with the public and treasury shares, and dividends by the fiscal year whose profit they come from. Smaller named holders are left out, so the rows may not reach `total_shares`. The dividend list can miss one: never add its rows up as a year's whole dividend, and say whether a row is interim or final when it says so.
+
+The tools do not supply live or daily prices, EPS, dividend yield, order execution, portfolio holdings, saved-research writes or alert delivery. Do not create those capabilities through guesses or unrelated endpoint calls.
