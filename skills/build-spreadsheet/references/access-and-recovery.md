@@ -1,10 +1,10 @@
 # Connection, access and recovery
 
-The plugin uses the named `datafinansial` MCP server at `https://mcp.datafinansial.com/mcp`. A connected existing DataFinansial account is required for protected research tools. Let the host manage account linking and token refresh. Never request passwords, personal access tokens, refresh tokens or OAuth codes in chat, print credentials, or send them to other services.
+The plugin uses its bundled `datafinansial` MCP server. A connected existing DataFinansial account is required for protected research tools. Let the host manage account linking and token refresh. Never request passwords, personal access tokens, refresh tokens or OAuth codes in chat, print credentials, or send them to other services.
 
 OAuth discovery requests the provider's `email` identity scope. That scope does not itself authorize research. The server separately requires a signed `mcp:read` application permission bound to this MCP resource and the user's active connection/grant. Do not ask the provider for an unsupported custom `mcp:read` OAuth scope or describe an ordinary website/email-scoped token as sufficient. PAT clients retain their separate `mcp:read` scope checks.
 
-Account entitlement and usage policy are server decisions shared with DataFinansial's website. Do not invent remaining units or monthly limits. One question may call several tools. Coverage checks do not consume the daily or monthly allowance. For an access denial, provide a neutral account link (`https://datafinansial.com/account`) and preserve useful partial results. Do not pitch an upgrade, add a surcharge, or initiate a digital-subscription checkout.
+Account entitlement and usage policy are server decisions shared with DataFinansial's website. Do not invent remaining units or monthly limits. One question may call several tools. Coverage checks do not consume the daily or monthly allowance. For an access denial, point to the account page on the DataFinansial website and preserve useful partial results. Do not pitch an upgrade, add a surcharge, or initiate a digital-subscription checkout.
 
 | Condition | Response |
 | --- | --- |
